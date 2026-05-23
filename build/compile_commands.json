@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/mnt/e22300da-c8ea-4544-bf9a-3c84f1b22d51/learning/numerical-simulation/mfem/fem-thermal-conduction/build",
+  "command": "/mnt/e22300da-c8ea-4544-bf9a-3c84f1b22d51/install_bin/ompi/bin/mpicxx -DFMT_HEADER_ONLY=1 -isystem /mnt/e22300da-c8ea-4544-bf9a-3c84f1b22d51/install_bin/mfem/include -isystem /mnt/e22300da-c8ea-4544-bf9a-3c84f1b22d51/install_bin/hypre/include -isystem /mnt/e22300da-c8ea-4544-bf9a-3c84f1b22d51/install_bin/hdf5/include -isystem /mnt/e22300da-c8ea-4544-bf9a-3c84f1b22d51/install_bin/Umpire/include  -o CMakeFiles/fem-thermal-conduction.dir/src/main.cpp.o -c /mnt/e22300da-c8ea-4544-bf9a-3c84f1b22d51/learning/numerical-simulation/mfem/fem-thermal-conduction/src/main.cpp",
+  "file": "/mnt/e22300da-c8ea-4544-bf9a-3c84f1b22d51/learning/numerical-simulation/mfem/fem-thermal-conduction/src/main.cpp",
+  "output": "CMakeFiles/fem-thermal-conduction.dir/src/main.cpp.o"
+}
+]
