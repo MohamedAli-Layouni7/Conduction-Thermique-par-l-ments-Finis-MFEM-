@@ -1,6 +1,6 @@
 # Conduction Thermique par Éléments Finis (MFEM)
 
-Simulation de la conduction thermique stationnaire par la méthode des éléments finis, basée sur la bibliothèque [MFEM](https://mfem.org/). Export des résultats au format ParaView (VTU).
+Simulation de la conduction thermique transitoire par la méthode des éléments finis, basée sur la bibliothèque [MFEM](https://mfem.org/). Export des résultats au format ParaView (VTU).
 
 ---
 
