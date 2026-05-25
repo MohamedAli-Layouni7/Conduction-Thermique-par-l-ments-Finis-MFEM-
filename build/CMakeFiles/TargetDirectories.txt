@@ -1,3 +1,0 @@
-/mnt/e22300da-c8ea-4544-bf9a-3c84f1b22d51/learning/numerical-simulation/mfem/fem-thermal-conduction/build/CMakeFiles/fem-thermal-conduction.dir
-/mnt/e22300da-c8ea-4544-bf9a-3c84f1b22d51/learning/numerical-simulation/mfem/fem-thermal-conduction/build/CMakeFiles/edit_cache.dir
-/mnt/e22300da-c8ea-4544-bf9a-3c84f1b22d51/learning/numerical-simulation/mfem/fem-thermal-conduction/build/CMakeFiles/rebuild_cache.dir
