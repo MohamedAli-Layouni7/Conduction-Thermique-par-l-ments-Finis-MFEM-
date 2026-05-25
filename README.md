@@ -128,7 +128,7 @@ Les résultats sont exportés dans le dossier `SimulationResults/`, visualisable
 - Support des conditions aux limites de Neumann et Robin
 - Ajout d'un terme source non constant (coefficient variable)
 - Activation de l'assemblage partiel (`AssemblyLevel::PARTIAL`) pour réduire l'empreinte mémoire
-
+- Utilisation des pointeurs partagés et uniques (shared_ptr/unique_ptr)
 ---
 
 ## Dépendances
